@@ -10,6 +10,23 @@
 *.userosscache
 *.sln.docstates
 *.env
+##це не помилка
+/DOCS
+AGENTS.md
+
+# Android signing & secrets (ArterialJournal)
+*.keystore
+*.jks
+*.p12
+*.pfx
+keystore.properties
+google-services.json
+service-account*.json
+play-billing-key.txt
+**/secrets.properties
+**/local.properties
+**/appsettings.Local.json
+**/appsettings.Development.json
 
 # User-specific files (MonoDevelop/Xamarin Studio)
 *.userprefs
