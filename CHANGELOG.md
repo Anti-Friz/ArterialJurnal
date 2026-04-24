@@ -13,6 +13,13 @@ between minor versions.
 
 - Base repository documentation: `README.md`, `CONTRIBUTING.md`, `SECURITY.md`,
   `PRIVACY_POLICY.md` (draft), `NOTICE`, this changelog.
+- Copilot instruction files under `.github/instructions/` covering C#/MAUI
+  conventions and cryptography / security invariants.
+- Solution skeleton: `ArterialJournal.sln` with 11 project stubs
+  (Domain, Crypto, Data, Export, Billing, Devices, HealthConnect, App, and
+  three test projects), `Directory.Build.props`, `Directory.Packages.props`
+  with Central Package Management enabled, `.editorconfig`, and `global.json`
+  pinned to .NET SDK `9.0.304`.
 
 ### Changed
 
