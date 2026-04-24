@@ -1,0 +1,16 @@
+<Project>
+
+  <PropertyGroup>
+    <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+    <CentralPackageTransitivePinningEnabled>true</CentralPackageTransitivePinningEnabled>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!--
+      Central Package Management.
+      Real versions are added per-task (F1.x+) as dependencies land.
+      Leave this list empty until the first real PackageReference appears.
+    -->
+  </ItemGroup>
+
+</Project>

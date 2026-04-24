@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <RootNamespace>ArterialJournal.Export</RootNamespace>
+    <AssemblyName>ArterialJournal.Export</AssemblyName>
+    <Description>CSV / PDF / FHIR / encrypted .aj export module.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ArterialJournal.Domain\ArterialJournal.Domain.csproj" />
+    <ProjectReference Include="..\ArterialJournal.Crypto\ArterialJournal.Crypto.csproj" />
+  </ItemGroup>
+
+</Project>

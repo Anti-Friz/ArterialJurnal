@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+    <RootNamespace>ArterialJournal.Crypto.Tests</RootNamespace>
+    <AssemblyName>ArterialJournal.Crypto.Tests</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\ArterialJournal.Crypto\ArterialJournal.Crypto.csproj" />
+  </ItemGroup>
+
+</Project>

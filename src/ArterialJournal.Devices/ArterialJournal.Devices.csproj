@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0-android</TargetFramework>
+    <SupportedOSPlatformVersion>26.0</SupportedOSPlatformVersion>
+    <RootNamespace>ArterialJournal.Devices</RootNamespace>
+    <AssemblyName>ArterialJournal.Devices</AssemblyName>
+    <Description>BLE integration for blood-pressure (BLP 0x1810) and heart-rate (HRP 0x180D) devices.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ArterialJournal.Domain\ArterialJournal.Domain.csproj" />
+  </ItemGroup>
+
+</Project>

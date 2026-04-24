@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <RootNamespace>ArterialJournal.Domain</RootNamespace>
+    <AssemblyName>ArterialJournal.Domain</AssemblyName>
+    <Description>Pure domain models and interfaces for Arterial Journal. No external dependencies.</Description>
+  </PropertyGroup>
+
+</Project>

@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0-android</TargetFramework>
+    <SupportedOSPlatformVersion>26.0</SupportedOSPlatformVersion>
+    <RootNamespace>ArterialJournal.HealthConnect</RootNamespace>
+    <AssemblyName>ArterialJournal.HealthConnect</AssemblyName>
+    <Description>Android Health Connect mirror (opt-in). Blood pressure and heart rate records only.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ArterialJournal.Domain\ArterialJournal.Domain.csproj" />
+  </ItemGroup>
+
+</Project>
