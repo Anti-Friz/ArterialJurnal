@@ -1,0 +1,36 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    MAUI head for Arterial Journal.
+    Android-only target in MVP. Building this project requires:
+        dotnet workload install maui
+    The other library projects in this solution build without the MAUI workload.
+  -->
+
+  <PropertyGroup>
+    <TargetFrameworks>net9.0-android</TargetFrameworks>
+    <OutputType>Exe</OutputType>
+    <UseMaui>true</UseMaui>
+    <SingleProject>true</SingleProject>
+    <RootNamespace>ArterialJournal.App</RootNamespace>
+    <AssemblyName>ArterialJournal.App</AssemblyName>
+
+    <ApplicationTitle>Arterial Journal</ApplicationTitle>
+    <ApplicationId>ua.antifriz.arterialjournal</ApplicationId>
+    <ApplicationVersion>1</ApplicationVersion>
+    <ApplicationDisplayVersion>0.0.1</ApplicationDisplayVersion>
+
+    <SupportedOSPlatformVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'android'">26.0</SupportedOSPlatformVersion>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ArterialJournal.Domain\ArterialJournal.Domain.csproj" />
+    <ProjectReference Include="..\ArterialJournal.Data\ArterialJournal.Data.csproj" />
+    <ProjectReference Include="..\ArterialJournal.Crypto\ArterialJournal.Crypto.csproj" />
+    <ProjectReference Include="..\ArterialJournal.Export\ArterialJournal.Export.csproj" />
+    <ProjectReference Include="..\ArterialJournal.Billing\ArterialJournal.Billing.csproj" />
+    <ProjectReference Include="..\ArterialJournal.Devices\ArterialJournal.Devices.csproj" />
+    <ProjectReference Include="..\ArterialJournal.HealthConnect\ArterialJournal.HealthConnect.csproj" />
+  </ItemGroup>
+
+</Project>

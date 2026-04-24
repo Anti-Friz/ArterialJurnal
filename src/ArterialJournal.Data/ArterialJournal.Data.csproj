@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <RootNamespace>ArterialJournal.Data</RootNamespace>
+    <AssemblyName>ArterialJournal.Data</AssemblyName>
+    <Description>EF Core + SQLCipher persistence layer for Arterial Journal.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ArterialJournal.Domain\ArterialJournal.Domain.csproj" />
+    <ProjectReference Include="..\ArterialJournal.Crypto\ArterialJournal.Crypto.csproj" />
+  </ItemGroup>
+
+</Project>

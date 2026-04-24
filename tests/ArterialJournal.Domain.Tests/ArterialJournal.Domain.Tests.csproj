@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+    <RootNamespace>ArterialJournal.Domain.Tests</RootNamespace>
+    <AssemblyName>ArterialJournal.Domain.Tests</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\ArterialJournal.Domain\ArterialJournal.Domain.csproj" />
+  </ItemGroup>
+
+  <!--
+    xUnit / test-sdk / fluentassertions PackageReferences land with F1.x tests.
+    Keeping this project as an empty class library until then lets the solution
+    build end-to-end without test runner dependencies.
+  -->
+
+</Project>

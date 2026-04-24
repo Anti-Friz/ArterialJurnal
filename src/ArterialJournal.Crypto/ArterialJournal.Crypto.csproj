@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <RootNamespace>ArterialJournal.Crypto</RootNamespace>
+    <AssemblyName>ArterialJournal.Crypto</AssemblyName>
+    <Description>Cryptographic primitives and key management for Arterial Journal.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ArterialJournal.Domain\ArterialJournal.Domain.csproj" />
+  </ItemGroup>
+
+</Project>
